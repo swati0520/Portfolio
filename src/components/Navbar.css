@@ -1,0 +1,19 @@
+.nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:24px;width:100%;height:78px;padding:0 7vw;border-bottom:1px solid var(--line);background:rgba(8,8,16,.82);backdrop-filter:blur(18px);transition:background .25s,box-shadow .25s}
+.nav.scrolled{background:rgba(8,8,16,.94);box-shadow:0 8px 30px #0005}
+.brand{display:inline-flex;flex:0 0 auto;align-items:baseline;gap:5px;white-space:nowrap;font:600 20px 'Space Grotesk',sans-serif;letter-spacing:-.8px;transition:filter .3s ease,text-shadow .3s ease}
+.brand-name{color:#f0eef8}
+.brand-domain{background:linear-gradient(105deg,#b79cff 10%,#8f7bff 45%,#62a9ff 90%);background-size:180% 100%;background-clip:text;-webkit-background-clip:text;color:transparent;transition:background-position .45s ease,filter .3s ease,text-shadow .3s ease}
+.brand:hover{filter:brightness(1.18);text-shadow:0 0 18px #9b7cff77}
+.brand:hover .brand-domain{background-position:100% 50%;filter:brightness(1.2);text-shadow:0 0 14px #9b7cff66}
+.nav nav{display:flex;align-items:center;justify-content:center;gap:clamp(18px,2.6vw,34px);min-width:0}
+.nav nav a,.nav-cta{font-size:12px;color:#c4c1d0}
+.nav nav a{position:relative;padding:12px 0;transition:color .25s ease,text-shadow .25s ease}
+.nav nav a:after{position:absolute;right:0;bottom:4px;left:0;height:1px;background:var(--purple);box-shadow:0 0 9px #a990ff99;content:'';transform:scaleX(0);transform-origin:left;transition:transform .24s}
+.nav nav a:hover,.nav nav a.active{color:#eee8ff;text-shadow:0 0 14px #a990ff55}
+.nav nav a:hover:after,.nav nav a.active:after{transform:scaleX(1)}
+.nav nav a.active:after{height:2px;box-shadow:0 0 10px #a990ff99}
+.nav-cta{flex:0 0 auto;padding:10px 15px;border:1px solid var(--line);border-radius:22px;white-space:nowrap;transition:color .25s ease,border-color .25s ease,background .25s ease,box-shadow .25s ease,transform .25s ease}
+.nav-cta:hover{transform:translateY(-1px) scale(1.025);border-color:#a990ff9c;background:#a990ff0d;box-shadow:0 0 18px #a990ff2e;color:#eee8ff}
+.menu-toggle{display:none;flex:0 0 auto;min-width:44px;min-height:44px;place-items:center;cursor:pointer;border:1px solid transparent;border-radius:8px;background:none;font-size:20px;transition:color .2s ease,background .2s ease,border-color .2s ease}
+.menu-toggle:hover{border-color:#a990ff44;background:#a990ff12;color:#d8ccff}
+.nav a:focus-visible,.menu-toggle:focus-visible{outline:2px solid #a990ff;outline-offset:5px;border-radius:3px}

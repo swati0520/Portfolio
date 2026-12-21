@@ -1,41 +1,33 @@
-import React from "react";
-import experience from "./data/experience.json";
+import './Experience.css'
 
-const Experience = () => {
+export default function Experience() {
   return (
-    <>
-      <div className="container ex" id="experience">
-        <h1>EXPERIENCE</h1>
-        {experience.map((data) => {
-          return (
-            <>
-              <div
-                key={data.id}
-                className="ex-items text-center my-5"
-                data-aos="zoom-in"
-                data-aos-duration="1000"
-              >
-                <div className="left">
-                  <img src={`/assets/${data.imageSrc}`} alt="" />
-                </div>
-                <div className="right">
-                  <h2>{data.role}</h2>
-                  <h4>
-                    <span style={{ color: "yellowgreen" }}>
-                      {data.startDate} {data.endDate}{" "}
-                    </span>{" "}
-                    <span style={{ color: "yellow" }}>{data.location}</span>
-                  </h4>
-                  <h5 style={{ color: "yellow" }}>{data.experiences[0]}</h5>
-                  <h5 style={{ color: "yellow" }}>{data.experiences[1]}</h5>
-                </div>
-              </div>
-            </>
-          );
-        })}
+    <section className="section experience-section" id="experience" aria-labelledby="experience-heading">
+      <p className="eyebrow">THE JOURNEY SO FAR</p>
+      <h2 id="experience-heading">Experience<span className="accent">.</span></h2>
+      <div className="timeline">
+        <article className="experience-card">
+          <span className="time"><time dateTime="2025-04">APR 2025</time> — <time dateTime="2026-09">SEP 2026</time></span>
+          <div className="experience-detail">
+            <h3>MERN Stack Developer</h3>
+            <p className="company">Gahmar Admark Solutions</p>
+            <p>Developed enterprise HRMS and payroll modules with Node.js, NestJS, and React. Built attendance and employee systems, RBAC, multi-tenant architecture, onboarding, location tracking, and reporting dashboards. Improved API response time by approximately 70%, reducing it from 800ms to 250ms through backend optimization.</p>
+          </div>
+        </article>
+        <article className="experience-card">
+          <span className="time"><time dateTime="2024-08">AUG 2024</time> — <time dateTime="2025-02">FEB 2025</time></span>
+          <div className="experience-detail">
+            <h3>MERN Stack Developer Intern</h3>
+            <p className="company">Hanumant Technology</p>
+            <p>Built applications, REST APIs, and authentication with React, Next.js, Node.js, Express, MongoDB, and MySQL; developed Socket.IO chat and an AI-powered Gmail-integrated email application.</p>
+          </div>
+        </article>
       </div>
-    </>
-  );
-};
-
-export default Experience;
+      <div className="education">
+        <p className="eyebrow">EDUCATION</p>
+        <p><b>MCA</b> · Galgotias University (2026–Ongoing)</p>
+        <p><b>PGDWD</b> · Government Polytechnic, Ghaziabad (2022–2023)</p>
+      </div>
+    </section>
+  )
+}

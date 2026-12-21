@@ -1,32 +1,28 @@
-import React, { useEffect } from "react";
-import Navbar from "./components/Navbar";
-import Home from "./components/Home";
-import Skills from "./components/Skills";
-import Projects from "./components/Projects";
-import Contact from './components/Contact'
-import BackgroundAnimation from './components/BackgroundAnimation'
-import Aos from "aos";
-import "aos/dist/aos.css"
+import Navbar from './components/Navbar.jsx'
+import Hero from './components/Hero.jsx'
+import About from './components/About.jsx'
+import Experience from './components/Experience.jsx'
+import Skills from './components/Skills.jsx'
+import Projects from './components/Projects.jsx'
+import GitHub from './components/GitHub.jsx'
+import Contact from './components/Contact.jsx'
+import Footer from './components/Footer.jsx'
+import './App.css'
 
-
-const App = () => {
- useEffect(() => {
-  Aos.init();
-  
- }, [])
- 
+export default function App() {
   return (
-    <>
-      <BackgroundAnimation />
+    <div className="app-shell">
       <Navbar />
-      <div className="container" style={{ position: "relative", zIndex: 1 }}>
-        <Home />
+      <main>
+        <Hero />
+        <About />
+        <Experience />
         <Skills />
         <Projects />
+        <GitHub />
         <Contact />
-      </div>
-    </>
-  );
-};
-
-export default App;
+      </main>
+      <Footer />
+    </div>
+  )
+}

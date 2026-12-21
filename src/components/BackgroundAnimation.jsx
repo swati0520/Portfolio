@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { FaLaptopCode, FaMicrochip, FaDatabase, FaServer, FaCode } from "react-icons/fa";
 
@@ -9,7 +9,7 @@ const TECH_ICONS = [FaLaptopCode, FaMicrochip, FaDatabase, FaServer, FaCode];
 // Tech Bokeh Colors
 const COLORS = ["#00f3ff", "#00ffff", "#bb00ff", "#ff9900", "#4d79ff"];
 
-const TechElement = ({ item, size, color, blur }) => {
+const renderTechElement = (item, size, color, blur) => {
   if (typeof item === "string") {
     return (
       <span
@@ -58,8 +58,6 @@ const BackgroundAnimation = () => {
 
   // Compute slight parallax offset based on cursor position for the interaction
   const parallaxX = (typeof window !== "undefined" ? (mousePosition.x - window.innerWidth / 2) * 0.05 : 0);
-  const parallaxY = (typeof window !== "undefined" ? (mousePosition.y - window.innerHeight / 2) * 0.05 : 0);
-
   // Generate multi-layered floating elements
   const generateLayer = (count, layerType) => {
     return Array.from({ length: count }).map((_, i) => {
@@ -148,12 +146,7 @@ const BackgroundAnimation = () => {
             pointerEvents: "none",
           }}
         >
-          <TechElement
-            item={particle.asset}
-            size={particle.size}
-            color={particle.color}
-            blur={particle.blur}
-          />
+          {renderTechElement(particle.asset, particle.size, particle.color, particle.blur)}
         </motion.div>
       ))}
 

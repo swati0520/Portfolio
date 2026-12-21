@@ -1,0 +1,106 @@
+.app-shell{overflow-x:clip}
+.section{width:min(100%,1184px);margin:0 auto;padding:125px 32px;scroll-margin-top:90px}
+.section h2{font:600 clamp(40px,5vw,64px)/1.02 'Space Grotesk';letter-spacing:-.045em;margin:15px 0 42px}
+.eyebrow{font:11px 'DM Mono',monospace;letter-spacing:1.5px;color:#aaa3be;text-transform:uppercase}
+.button{padding:14px 17px;border:1px solid var(--line);border-radius:4px;background:transparent;font-size:12px;cursor:pointer}
+.button.primary{border-color:#a990ff;background:#a990ff;color:#11101a;font-weight:700}
+.button span{margin-left:18px}
+.text-link{position:relative;display:inline-flex;align-items:center;gap:4px;padding-bottom:5px;border-bottom:1px solid #71638f;color:#cbc4df;font-size:12px;transition:color .25s ease,border-color .25s ease,letter-spacing .25s ease}
+.text-link:after{position:absolute;right:0;bottom:-2px;left:0;height:1px;background:linear-gradient(90deg,#a990ff,#6daaff);content:'';transform:scaleX(0);transform-origin:left;transition:transform .28s ease}
+.text-link:hover{color:var(--purple);letter-spacing:.15px}
+.text-link:hover:after{transform:scaleX(1)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #a990ff;outline-offset:4px}
+
+/* Responsive */
+@media(max-width:1050px){
+  .hero{padding-right:8vw;padding-left:8vw}
+  .hero-copy{max-width:54%}
+  .planet{top:19%;right:5%;width:min(38vw,390px)}
+  .hero-note{left:8vw}
+  .section{padding-right:28px;padding-left:28px}
+  .about{gap:38px}
+  .experience-card{grid-template-columns:minmax(130px,165px) minmax(0,1fr);gap:22px;padding:21px 18px}
+}
+@media(max-width:900px){
+  .nav{padding-right:5vw;padding-left:5vw}
+  .nav nav{gap:clamp(14px,2vw,22px)}
+  .nav nav a,.nav-cta{font-size:11px}
+  .skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .other-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .repo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .nav{height:72px;gap:10px;padding:0 18px}
+  .nav nav{position:absolute;top:71px;right:0;left:0;display:none;align-items:stretch;justify-content:flex-start;gap:7px;max-height:calc(100dvh - 72px);overflow-y:auto;overscroll-behavior:contain;padding:18px;background:#0d0c17;border-bottom:1px solid var(--line)}
+  .nav nav.open{display:flex;flex-direction:column}
+  .nav nav a{display:flex;align-items:center;min-height:46px;padding:10px 12px;border-radius:5px}
+  .nav nav a:after{right:auto;bottom:5px;left:12px;width:32px}
+  .nav nav a:hover,.nav nav a.active{background:#a990ff0a}
+  .menu-toggle{display:grid;order:2}
+  .nav-cta{order:1;margin-left:auto}
+  .brand{order:0;margin-right:auto;font-size:19px}
+  .hero{min-height:calc(100svh - 72px);align-items:center;padding:clamp(95px,13vh,130px) 25px 105px;background:radial-gradient(ellipse at 82% 29%,#211b42 0,transparent 37%),radial-gradient(ellipse at 75% 75%,#101c38 0,transparent 42%),#080810}
+  .hero-copy{max-width:min(100%,560px)}
+  .hero h1{margin:18px 0 21px;font-size:clamp(46px,10vw,66px);line-height:1.04;letter-spacing:-.052em}
+  .hero .intro{max-width:470px;font-size:14px}
+  .planet{top:12%;right:-13%;width:min(48vw,270px);opacity:.48;box-shadow:inset -30px -25px 48px #03040bd9,inset 12px 9px 28px #d8ccff4c,0 0 55px #8b70ff40,0 0 110px #688aff22}
+  .orbit{top:7%;right:-19%;width:78vw;height:78vw}
+  .orbit-two{top:1%;right:-28%;display:block;width:95vw;height:95vw}
+  .hero-note{bottom:24px;left:25px;max-width:calc(100% - 50px);font-size:9px}
+  .hero-index{right:25px;bottom:29px}
+  .section{padding:85px 24px;scroll-margin-top:78px}
+  .about{grid-template-columns:1fr;align-items:start;gap:18px}
+  .about .section-head h2{margin-bottom:22px}
+  .about-copy{max-width:none;padding-top:0}
+  .about-copy>p{font-size:14px}
+  .stats{gap:9px;margin:24px 0}
+  .stats>div{padding:15px 11px}
+  .experience-card{grid-template-columns:1fr;gap:12px;padding:19px 17px}
+  .time{padding-top:0}
+  .experience-detail h3{font-size:19px}
+  .education{grid-template-columns:1fr;gap:10px;padding:19px}
+  .education .eyebrow{grid-column:auto}
+  .project-grid{grid-template-columns:1fr;gap:20px}
+  .preview{min-height:310px;aspect-ratio:1.55}
+  .preview-ui{inset:48px 8% 14px;padding:14px}
+  .other-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .live-project-grid{grid-template-columns:1fr}
+  .contact-layout{grid-template-columns:1fr;gap:28px}
+  footer{flex-wrap:wrap;padding:25px}
+}
+@media(max-width:480px){
+  .nav{gap:7px;padding:0 14px}
+  .nav-cta{padding:9px 11px;font-size:10px}
+  .brand{font-size:18px}
+  .menu-toggle{min-width:42px;min-height:42px}
+  .hero{padding-right:22px;padding-left:22px}
+  .hero h1{font-size:clamp(43px,11.5vw,54px)}
+  .hero .actions{gap:12px;margin-top:24px}
+  .hero .actions .button{padding:13px 14px}
+  .hero-note{bottom:20px;left:22px;gap:8px;padding:8px 10px;font-size:8px}
+  .note-line{width:22px}
+  .hero-index{display:none}
+  .planet{top:10%;right:-21%;width:min(54vw,235px);opacity:.38}
+  .section{padding-right:20px;padding-left:20px}
+  .stats{gap:7px}
+  .stats>div{padding:13px 9px}
+  .stats b{font-size:25px}
+  .stats small{font-size:9px}
+  .skill-grid{grid-template-columns:1fr}
+  .other-project-grid{grid-template-columns:1fr 1fr}
+  .repo-grid{grid-template-columns:1fr}
+  .live-project-card{gap:10px;padding:13px}
+  .live-project-card a{font-size:9px}
+  .contact form{grid-template-columns:1fr}
+  .contact label:nth-child(n){grid-column:1}
+  .education p:not(.eyebrow){display:block}
+  footer p{order:3;width:100%}
+}
+
+/* Reduced motion */
+@media(prefers-reduced-motion:reduce){
+  .nav,.nav nav a,.nav nav a:after,.brand,.brand-domain,.button,.text-link,.skill,.stats>div,.experience-card,.project,.preview,.preview-ui,.other-project-card,.live-project-card,.repo,.assistant-button,footer a{transition:none}
+  .nav-cta:hover,.hero .actions .button:hover,.hero .actions .text-link:hover,.stats>div:hover,.skill:hover,.experience-card:hover,.project:hover,.project:hover .preview,.project:hover .preview-ui,.other-project-card:hover,.live-project-card:hover,.repo:hover,.assistant-button:hover,footer a:hover{transform:none}
+  .planet:after,.live-dot{animation:none}
+  .planet{will-change:auto}
+}

@@ -1,0 +1,13 @@
+.timeline{display:grid;gap:14px}
+.experience-card{position:relative;display:grid;grid-template-columns:minmax(155px,205px) minmax(0,1fr);align-items:start;gap:clamp(20px,4vw,48px);min-width:0;padding:24px 22px;border:1px solid #ffffff12;border-radius:9px;background:linear-gradient(115deg,#ffffff07,#ffffff02);transition:transform .25s ease,border-color .25s ease,background .25s ease,box-shadow .25s ease}
+.experience-card:hover{transform:translateX(4px);border-color:#a990ff48;background:linear-gradient(115deg,#a990ff0b,#ffffff03);box-shadow:0 14px 30px #0003}
+.time{position:relative;display:block;padding:4px 0 0 15px;color:#bbaaff;font:9px/1.6 'DM Mono';letter-spacing:.45px}
+.time:before{position:absolute;top:9px;left:0;width:6px;height:6px;border-radius:50%;background:#a990ff;box-shadow:0 0 11px #a990ff8c;content:''}
+.experience-detail{min-width:0}
+.experience-detail h3{margin:0;font:600 20px/1.25 'Space Grotesk';letter-spacing:-.35px}
+.company{margin:7px 0 13px;color:#c6b9ed;font-size:12px;line-height:1.5}
+.experience-detail>p:last-child{margin:0;color:#aaa8b7;font-size:13px;line-height:1.85}
+.education{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;margin-top:24px;padding:22px 24px;border:1px solid #ffffff14;border-radius:9px;background:linear-gradient(135deg,#a990ff0a,#6daaff05);color:#aaa8b7;font-size:13px}
+.education .eyebrow{grid-column:1/-1;margin:0 0 3px;color:#b6a2ff}
+.education p:not(.eyebrow){display:block;margin:0;line-height:1.7}
+.education b{margin-right:4px;color:#eee9fa}
