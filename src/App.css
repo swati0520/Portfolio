@@ -27,7 +27,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #a990
   .nav nav a,.nav-cta{font-size:11px}
   .skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .other-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .repo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:760px){
   .nav{height:72px;gap:10px;padding:0 18px}
@@ -88,7 +87,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #a990
   .stats small{font-size:9px}
   .skill-grid{grid-template-columns:1fr}
   .other-project-grid{grid-template-columns:1fr 1fr}
-  .repo-grid{grid-template-columns:1fr}
   .live-project-card{gap:10px;padding:13px}
   .live-project-card a{font-size:9px}
   .contact form{grid-template-columns:1fr}
@@ -99,8 +97,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #a990
 
 /* Reduced motion */
 @media(prefers-reduced-motion:reduce){
-  .nav,.nav nav a,.nav nav a:after,.brand,.brand-domain,.button,.text-link,.skill,.stats>div,.experience-card,.project,.preview,.preview-ui,.other-project-card,.live-project-card,.repo,.assistant-button,footer a{transition:none}
-  .nav-cta:hover,.hero .actions .button:hover,.hero .actions .text-link:hover,.stats>div:hover,.skill:hover,.experience-card:hover,.project:hover,.project:hover .preview,.project:hover .preview-ui,.other-project-card:hover,.live-project-card:hover,.repo:hover,.assistant-button:hover,footer a:hover{transform:none}
+  .nav,.nav nav a,.nav nav a:after,.brand,.brand-domain,.button,.text-link,.skill,.stats>div,.experience-card,.project,.preview,.preview-ui,.other-project-card,.live-project-card,.assistant-button,footer a{transition:none}
+  .nav-cta:hover,.hero .actions .button:hover,.hero .actions .text-link:hover,.stats>div:hover,.skill:hover,.experience-card:hover,.project:hover,.project:hover .preview,.project:hover .preview-ui,.other-project-card:hover,.live-project-card:hover,.assistant-button:hover,footer a:hover{transform:none}
   .planet:after,.live-dot{animation:none}
   .planet{will-change:auto}
 }

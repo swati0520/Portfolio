@@ -1,5 +1,4 @@
 import { motion, useReducedMotion } from 'framer-motion'
-import './Footer.css'
 
 export default function Footer() {
   const reduceMotion = useReducedMotion()
@@ -11,6 +10,12 @@ export default function Footer() {
       viewport={{ once: true }}
       variants={{ hidden: { opacity: 0, y: 16 }, show: { opacity: 1, y: 0, transition: { staggerChildren: 0.1 } } }}
     >
+      <style>{`footer{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:28px 7vw;border-top:1px solid var(--line);color:#898594;font-size:10px}
+footer p{margin:0}
+footer>div{display:flex;gap:20px}
+footer a{transition:color .2s,transform .2s}
+footer a:hover{transform:translateY(-2px);color:var(--purple)}
+footer .brand{color:white}`}</style>
       <a className="brand" href="#home" aria-label="Swati.dev home">
         <span className="brand-name">Swati</span><span className="brand-domain">.dev</span>
       </a>

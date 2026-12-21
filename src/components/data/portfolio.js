@@ -1,4 +1,4 @@
-export const navigation = ['About', 'Experience', 'Skills', 'Projects', 'GitHub', 'Contact']
+export const navigation = ['About', 'Experience', 'Skills', 'Projects', 'Contact']
 
 export const skills = {
   Frontend: 'React.js, Next.js, JavaScript, Redux Toolkit, React Query, HTML5, CSS3, Tailwind CSS, Material UI, Axios, Formik, React Hook Form',

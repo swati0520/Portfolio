@@ -4,7 +4,6 @@ import About from './components/About.jsx'
 import Experience from './components/Experience.jsx'
 import Skills from './components/Skills.jsx'
 import Projects from './components/Projects.jsx'
-import GitHub from './components/GitHub.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 import './App.css'
@@ -19,7 +18,6 @@ export default function App() {
         <Experience />
         <Skills />
         <Projects />
-        <GitHub />
         <Contact />
       </main>
       <Footer />
