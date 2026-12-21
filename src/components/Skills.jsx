@@ -13,7 +13,9 @@ export default function Skills() {
 .skill-no{display:inline-block;color:#a990ff;font:10px 'DM Mono';letter-spacing:1px}
 .skill h3{margin:17px 0 8px;color:#f0edf8;font:500 18px 'Space Grotesk';transition:color .25s ease,text-shadow .25s ease}
 .skill:hover h3{color:#d4c6ff;text-shadow:0 0 15px #a990ff66}
-.skill p{margin:0;color:#a6a2b2;font-size:12px;line-height:1.8}`}</style>
+.skill p{margin:0;color:#a6a2b2;font-size:12px;line-height:1.8}
+@media(max-width:900px){.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.skill-grid{grid-template-columns:1fr}}`}</style>
       <p className="eyebrow">MY TOOLKIT</p>
       <h2 id="skills-heading">Skills in <em>orbit.</em></h2>
       <div className="skill-grid">

@@ -23,7 +23,7 @@ function renderProjectPreview(index) {
       aria-label={`${
         isMail
           ? 'AI Mail email dashboard'
-          : 'Satya Solar Systems solar energy website'
+          : 'Zamboree local discovery and shopping platform'
       } UI concept illustration`}
     >
       <style>{`.projects-section .project-group{margin-top:42px}
@@ -62,29 +62,29 @@ function renderProjectPreview(index) {
 .concept-network i{width:7px;height:7px;border-radius:50%;background:#a990ff;box-shadow:0 0 8px #a990ff55}
 .concept-network span{color:#aaa8b7;font:8px 'DM Mono';letter-spacing:.4px}
 .concept-pms-art{display:grid;grid-template-columns:24px minmax(0,1fr);gap:clamp(8px,1.2vw,14px);align-items:stretch;min-width:0;min-height:clamp(112px,13vw,146px);padding:5px 0}
-.solar-sidebar{display:flex;flex-direction:column;align-items:center;gap:clamp(9px,1.1vw,13px);padding:8px 3px;border:1px solid #ffffff12;border-radius:5px;background:#ffffff05}
-.solar-sidebar strong{display:grid;width:16px;height:16px;place-items:center;border-radius:4px;background:#f0a64a;color:#18202a;font:700 7px 'DM Mono'}
-.solar-sidebar i{width:9px;height:9px;border:1px solid #c5d3d733;border-radius:3px;background:#dce8ef12}
-.solar-sidebar i:first-of-type{border-color:#f0a64a88;background:#f0a64a30}
-.solar-workspace{display:flex;flex-direction:column;justify-content:space-between;gap:8px;min-width:0}
-.solar-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;min-width:0}
-.solar-heading>div{display:grid;gap:3px;min-width:0}
-.solar-heading small,.solar-panel>small{color:#9caebe;font:7px 'DM Mono';letter-spacing:.6px}
-.solar-heading strong{overflow:hidden;color:#edf2f7;font:500 clamp(9px,1vw,12px)/1.25 'Space Grotesk';text-overflow:ellipsis;white-space:nowrap}
-.solar-heading>span{width:18px;height:18px;flex:0 0 18px;border:1px solid #ffffff20;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f9d58c,#de9142 48%,#315c78 52%,#17293b)}
-.solar-panels{display:grid;grid-template-columns:1.1fr .9fr;gap:7px;min-width:0;flex:1}
-.solar-panel{display:flex;flex-direction:column;gap:7px;min-width:0;padding:clamp(7px,.9vw,10px);border:1px solid #ffffff14;border-radius:5px;background:linear-gradient(145deg,#ffffff0a,#ffffff03)}
-.solar-array{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;align-content:center;flex:1;min-height:24px;padding:5px;border:1px solid #ffffff14;border-radius:4px;background:linear-gradient(145deg,#23465b66,#142334)}
-.solar-array i{min-height:8px;border:1px solid #82b8d955;border-radius:2px;background:linear-gradient(135deg,#5080a866,#192b3d)}
-.solar-panel-main>span{color:#b9c5d0;font-size:7px}
-.solar-panel-list>span{display:flex;align-items:center;gap:5px;overflow:hidden;color:#c8d0d9;font-size:clamp(7px,.75vw,9px);text-overflow:ellipsis;white-space:nowrap}
-.solar-panel-list>span>i{width:5px;height:5px;flex:0 0 5px;border-radius:50%;background:#e5a454;box-shadow:0 0 6px #e5a45455}
+.marketplace-sidebar{display:flex;flex-direction:column;align-items:center;gap:clamp(9px,1.1vw,13px);padding:8px 3px;border:1px solid #ffffff12;border-radius:5px;background:#ffffff05}
+.marketplace-sidebar strong{display:grid;width:16px;height:16px;place-items:center;border-radius:4px;background:#a990ff;color:#18202a;font:700 7px 'DM Mono'}
+.marketplace-sidebar i{width:9px;height:9px;border:1px solid #c5d3d733;border-radius:3px;background:#dce8ef12}
+.marketplace-sidebar i:first-of-type{border-color:#a990ff88;background:#a990ff30}
+.marketplace-workspace{display:flex;flex-direction:column;justify-content:space-between;gap:8px;min-width:0}
+.marketplace-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;min-width:0}
+.marketplace-heading>div{display:grid;gap:3px;min-width:0}
+.marketplace-heading small{color:#9caebe;font:7px 'DM Mono';letter-spacing:.6px}
+.marketplace-heading strong{overflow:hidden;color:#edf2f7;font:500 clamp(9px,1vw,12px)/1.25 'Space Grotesk';text-overflow:ellipsis;white-space:nowrap}
+.marketplace-heading>span{width:18px;height:18px;flex:0 0 18px;border:1px solid #ffffff20;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d8ccff,#a990ff 48%,#315c78 52%,#17293b)}
+.marketplace-panels{display:grid;grid-template-columns:1.1fr .9fr;gap:7px;min-width:0;flex:1}
+.marketplace-panel{display:flex;flex-direction:column;gap:7px;min-width:0;padding:clamp(7px,.9vw,10px);border:1px solid #ffffff14;border-radius:5px;background:linear-gradient(145deg,#ffffff0a,#ffffff03)}
+.marketplace-panel>small{color:#9caebe;font:7px 'DM Mono';letter-spacing:.6px}
+.marketplace-panel>span{display:flex;align-items:center;gap:5px;overflow:hidden;color:#c8d0d9;font-size:clamp(7px,.75vw,9px);text-overflow:ellipsis;white-space:nowrap}
+.marketplace-panel>span>i{width:5px;height:5px;flex:0 0 5px;border-radius:50%;background:#a990ff;box-shadow:0 0 6px #a990ff55}
 .project-meta{position:relative;z-index:3;display:flex;flex:0 0 auto;flex-direction:column;align-items:flex-start;min-width:0;padding:20px 8px 9px;overflow-wrap:anywhere}
 .project-meta .eyebrow{margin:0;color:#b5a2ff;font-size:9px}
 .project-meta h3{margin:12px 0;font:600 clamp(19px,2vw,25px)/1.25 'Space Grotesk'}
 .project-meta>p:not(.eyebrow){margin:0 0 14px;color:#aaa8b7;font-size:13px;line-height:1.75}
 .project-features{padding-top:12px;border-top:1px solid #ffffff14}
 .project-features b{color:#c2adff;font-size:10px;letter-spacing:.8px}
+.project-feature-list{display:grid;gap:6px;margin:10px 0 0;padding-left:17px;color:#aaa8b7;font-size:12px;line-height:1.6}
+.project-feature-list li{padding-left:2px}
 .project-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:0;padding-top:10px}
 .project-live{display:inline-flex;padding:10px 14px;border:1px solid #a990ff66;border-radius:4px;color:#d9ceff;font-size:11px;transition:background .2s,box-shadow .2s}
 .project-live:hover{background:#a990ff19;box-shadow:0 0 18px #9d83ff30}
@@ -104,13 +104,25 @@ function renderProjectPreview(index) {
 .live-project-card h3{margin:0;color:#eeeaf7;font:500 15px/1.35 'Space Grotesk';overflow-wrap:anywhere}
 .live-project-card p{margin:5px 0 0;color:#9896a8;font-size:10px;overflow-wrap:anywhere}
 .live-project-card a{flex:0 0 auto;margin-left:auto;padding-bottom:3px;border-bottom:1px solid #71638f;color:#c7b9f2;font-size:10px;white-space:nowrap}
-.live-project-card a:hover{color:#fff}`}</style>
+.live-project-card a:hover{color:#fff}
+@media(max-width:900px){.other-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+.project-grid{grid-template-columns:1fr;gap:20px}
+.preview{min-height:280px;aspect-ratio:1.55}
+.preview-ui{inset:48px 8% 14px;padding:14px}
+.live-project-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+.other-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.live-project-card{gap:10px;padding:13px}
+.live-project-card a{font-size:9px}
+}`}</style>
       <span className="preview-label">
         UI CONCEPT · {String(index + 1).padStart(2, '0')}
       </span>
 
       <div className="preview-ui">
-        <b>{isMail ? 'AI Mail Inbox' : 'Satya Solar Systems'}</b>
+        <b>{isMail ? 'AI Mail Inbox' : 'Zamboree'}</b>
 
         {isMail ? (
           <>
@@ -141,31 +153,32 @@ function renderProjectPreview(index) {
           </>
         ) : (
           <div className="concept-pms-art" aria-hidden="true">
-            <aside className="solar-sidebar">
-              <strong>SS</strong>
+            <aside className="marketplace-sidebar">
+              <strong>Z</strong>
               <i />
               <i />
               <i />
             </aside>
-            <div className="solar-workspace">
-              <div className="solar-heading">
+            <div className="marketplace-workspace">
+              <div className="marketplace-heading">
                 <div>
-                  <small>WORKSPACE</small>
-                  <strong>Solar operations</strong>
+                  <small>DISCOVER</small>
+                  <strong>Local businesses</strong>
                 </div>
                 <span />
               </div>
-              <div className="solar-panels">
-                <div className="solar-panel solar-panel-main">
-                  <small>PROJECT OVERVIEW</small>
-                  <div className="solar-array"><i /><i /><i /><i /><i /><i /><i /><i /><i /></div>
-                  <span>Solar site</span>
+              <div className="marketplace-panels">
+                <div className="marketplace-panel">
+                  <small>EXPLORE</small>
+                  <span><i />Healthcare</span>
+                  <span><i />Essentials</span>
+                  <span><i />Fashion</span>
                 </div>
-                <div className="solar-panel solar-panel-list">
-                  <small>PROJECTS</small>
-                  <span><i />Site planning</span>
-                  <span><i />Installation</span>
-                  <span><i />Service work</span>
+                <div className="marketplace-panel">
+                  <small>FOR YOU</small>
+                  <span><i />Products</span>
+                  <span><i />Offers</span>
+                  <span><i />Updates</span>
                 </div>
               </div>
             </div>
@@ -268,9 +281,18 @@ export default function Projects() {
                 {project.description && <p>{project.description}</p>}
 
                 {project.features && (
-                  <p className="project-features">
-                    <b>KEY FEATURES</b> {project.features}
-                  </p>
+                  Array.isArray(project.features) ? (
+                    <div className="project-features">
+                      <b>KEY FEATURES</b>
+                      <ul className="project-feature-list">
+                        {project.features.map(feature => <li key={feature}>{feature}</li>)}
+                      </ul>
+                    </div>
+                  ) : (
+                    <p className="project-features">
+                      <b>KEY FEATURES</b> {project.features}
+                    </p>
+                  )
                 )}
 
                 <div className="project-actions">

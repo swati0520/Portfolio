@@ -55,7 +55,29 @@ export default function Navbar() {
 .nav-cta:hover{transform:translateY(-1px) scale(1.025);border-color:#a990ff9c;background:#a990ff0d;box-shadow:0 0 18px #a990ff2e;color:#eee8ff}
 .menu-toggle{display:none;flex:0 0 auto;min-width:44px;min-height:44px;place-items:center;cursor:pointer;border:1px solid transparent;border-radius:8px;background:none;font-size:20px;transition:color .2s ease,background .2s ease,border-color .2s ease}
 .menu-toggle:hover{border-color:#a990ff44;background:#a990ff12;color:#d8ccff}
-.nav a:focus-visible,.menu-toggle:focus-visible{outline:2px solid #a990ff;outline-offset:5px;border-radius:3px}`}</style>
+.nav a:focus-visible,.menu-toggle:focus-visible{outline:2px solid #a990ff;outline-offset:5px;border-radius:3px}
+@media(max-width:900px){
+.nav{padding-right:5vw;padding-left:5vw}
+.nav nav{gap:clamp(14px,2vw,22px)}
+.nav nav a,.nav-cta{font-size:11px}
+}
+@media(max-width:860px){
+.nav{height:72px;gap:10px;padding:0 18px}
+.nav nav{position:absolute;top:71px;right:0;left:0;display:none;align-items:stretch;justify-content:flex-start;gap:7px;max-height:calc(100dvh - 72px);overflow-y:auto;overscroll-behavior:contain;padding:18px;background:#0d0c17;border-bottom:1px solid var(--line)}
+.nav nav.open{display:flex;flex-direction:column}
+.nav nav a{display:flex;align-items:center;min-height:46px;padding:10px 12px;border-radius:5px}
+.nav nav a:after{right:auto;bottom:5px;left:12px;width:32px}
+.nav nav a:hover,.nav nav a.active{background:#a990ff0a}
+.menu-toggle{display:grid;order:2}
+.nav-cta{order:1;margin-left:auto}
+.brand{order:0;margin-right:auto;font-size:19px}
+}
+@media(max-width:480px){
+.nav{gap:7px;padding:0 14px}
+.nav-cta{padding:9px 11px;font-size:10px}
+.brand{font-size:18px}
+.menu-toggle{min-width:42px;min-height:42px}
+}`}</style>
       <a className="brand" href="#home" aria-label="Swati.dev home">
         <span className="brand-name">Swati</span><span className="brand-domain">.dev</span>
       </a>

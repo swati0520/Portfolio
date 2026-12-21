@@ -28,13 +28,17 @@ export const featuredProjects = [
 
 
   {
-    title: 'Satya Solar Systems – Solar Energy Website',
-     tech: 'React.js · Node.js ',
+    title: 'Zamboree – Neighbourhood Shopping Platform',
+    tech: 'NEXT.js · Node.js · ',
     description:
-      'A comprehensive solar energy business platform designed to showcase residential, commercial, and industrial solar solutions. It highlights solar installation services, energy savings opportunities, customer support.',
-    features:
-      'Residential & Commercial Solar Solutions  · Solar Savings Calculator · Flexible Financing Options · Premium Solar Panels · Battery Storage & Hybrid Systems · Solar Operations & Maintenance · EV Charging Solutions ',
-    url: 'https://satyasolarsystems.com',
+      'A hyperlocal marketplace connecting customers with nearby businesses, sellers, and service providers to discover products, services, and offers.',
+    features: [
+      'Smart business and product search',
+      'Browse products and services',
+      // 'Add products to cart and place orders',
+      'Business offers, updates, and announcements',
+    ],
+    url: 'https://zamboree.com/',
     linkLabel: 'Live Project',
   },
 
@@ -51,12 +55,11 @@ export const otherProjects = [
 ]
 
 export const liveProjects = [
-  ['The Thela Buddy', 'https://thelabuddy.com'],
   ['AllDish', 'https://alldish.in'],
   ['Polytechnic Deoria Guru', 'https://polytechnicdeoriaguru.com'],
   ['Polytechnic Admin', 'https://admin.polytechnicdeoriaguru.com'],
   ['Festival Bazaar', 'https://app.festivalbazaar.shop'],
-  ['Zamboree – Business Integration Platform', 'https://zamboree.com'],
+  ['Zamboree – Local Shopping & Services Platform', 'https://zamboree.com/'],
   ['Home Haven – Construction & Interior', 'https://homeheavenconstructionsinterior.com/'],
   ['Ankit Electronics – E-commerce Website', 'https://www.ankitelectronics.online/'],
 ]

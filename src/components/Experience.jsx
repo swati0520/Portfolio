@@ -14,7 +14,16 @@ export default function Experience() {
 .education{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;margin-top:24px;padding:22px 24px;border:1px solid #ffffff14;border-radius:9px;background:linear-gradient(135deg,#a990ff0a,#6daaff05);color:#aaa8b7;font-size:13px}
 .education .eyebrow{grid-column:1/-1;margin:0 0 3px;color:#b6a2ff}
 .education p:not(.eyebrow){display:block;margin:0;line-height:1.7}
-.education b{margin-right:4px;color:#eee9fa}`}</style>
+.education b{margin-right:4px;color:#eee9fa}
+@media(max-width:1050px){.experience-card{grid-template-columns:minmax(130px,165px) minmax(0,1fr);gap:22px;padding:21px 18px}}
+@media(max-width:760px){
+.experience-card{grid-template-columns:1fr;gap:12px;padding:19px 17px}
+.time{padding-top:0}
+.experience-detail h3{font-size:19px}
+.education{grid-template-columns:1fr;gap:10px;padding:19px}
+.education .eyebrow{grid-column:auto}
+}
+@media(max-width:480px){.education p:not(.eyebrow){display:block}}`}</style>
       <p className="eyebrow">THE JOURNEY SO FAR</p>
       <h2 id="experience-heading">Experience<span className="accent">.</span></h2>
       <div className="timeline">

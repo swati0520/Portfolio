@@ -15,7 +15,9 @@ footer p{margin:0}
 footer>div{display:flex;gap:20px}
 footer a{transition:color .2s,transform .2s}
 footer a:hover{transform:translateY(-2px);color:var(--purple)}
-footer .brand{color:white}`}</style>
+footer .brand{color:white}
+@media(max-width:760px){footer{flex-wrap:wrap;padding:25px}}
+@media(max-width:480px){footer p{order:3;width:100%}}`}</style>
       <a className="brand" href="#home" aria-label="Swati.dev home">
         <span className="brand-name">Swati</span><span className="brand-domain">.dev</span>
       </a>

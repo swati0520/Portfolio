@@ -31,7 +31,13 @@ export default function Contact() {
 .assistant-button:active{transform:translateY(0) scale(.98)}
 .chat-box{margin-top:14px;padding:16px;border:1px solid var(--line);border-radius:6px;background:#10101bbd;font-size:12px}
 .chat-box p{line-height:1.7}
-.chat-box button{padding:7px 10px;border:1px solid #ffffff24;border-radius:4px;background:transparent;cursor:pointer}`}</style>
+.chat-box button{padding:7px 10px;border:1px solid #ffffff24;border-radius:4px;background:transparent;cursor:pointer}
+@media(max-width:760px){.contact-layout{grid-template-columns:1fr;gap:28px}}
+@media(max-width:480px){
+.contact form{grid-template-columns:1fr}
+.contact label:nth-child(n){grid-column:1}
+.contact{padding-bottom:80px}
+}`}</style>
       <p className="eyebrow">HAVE A PROJECT IN MIND?</p>
       <h2 id="contact-heading">Let’s make<br /><em>something matter.</em></h2>
       <div className="contact-layout">

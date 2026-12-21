@@ -49,7 +49,34 @@ export default function Hero() {
 .planet:before{position:absolute;inset:0;border-radius:50%;pointer-events:none;background:radial-gradient(ellipse at 28% 22%,#ffffff8a 0,transparent 20%),radial-gradient(ellipse at 76% 76%,#687fff25 0,transparent 48%);content:'';mix-blend-mode:screen}
 .planet:after{position:absolute;z-index:2;inset:35% -21%;border:1px solid #d2c5ff9c;border-radius:50%;box-shadow:0 0 14px #b7a0ff77,0 0 35px #7894ff3c;content:'';transform:rotate(-22deg) rotateY(62deg);animation:ring-orbit 28s linear infinite}
 @keyframes ring-orbit{from{transform:rotate(-22deg) rotateY(62deg) rotateZ(0deg)}to{transform:rotate(-22deg) rotateY(62deg) rotateZ(360deg)}}
-@keyframes availability-glow{0%,100%{box-shadow:0 0 8px #a4e7c188}50%{box-shadow:0 0 14px #a4e7c1,0 0 23px #a4e7c155}}`}</style>
+@keyframes availability-glow{0%,100%{box-shadow:0 0 8px #a4e7c188}50%{box-shadow:0 0 14px #a4e7c1,0 0 23px #a4e7c155}}
+@media(max-width:1050px){
+.hero{padding-right:8vw;padding-left:8vw}
+.hero-copy{max-width:54%}
+.planet{top:19%;right:5%;width:min(38vw,390px)}
+.hero-note{left:8vw}
+}
+@media(max-width:860px){
+.hero{min-height:calc(100svh - 72px);align-items:center;padding:clamp(95px,13vh,130px) 28px 105px;background:radial-gradient(ellipse at 82% 29%,#211b42 0,transparent 37%),radial-gradient(ellipse at 75% 75%,#101c38 0,transparent 42%),#080810}
+.hero-copy{max-width:min(100%,560px)}
+.hero h1{margin:18px 0 21px;font-size:clamp(46px,8vw,66px);line-height:1.04;letter-spacing:-.052em}
+.hero .intro{max-width:470px;font-size:14px}
+.planet{top:12%;right:-13%;width:min(48vw,270px);opacity:.48;box-shadow:inset -30px -25px 48px #03040bd9,inset 12px 9px 28px #d8ccff4c,0 0 55px #8b70ff40,0 0 110px #688aff22}
+.orbit{top:7%;right:-19%;width:78vw;height:78vw}
+.orbit-two{top:1%;right:-28%;display:block;width:95vw;height:95vw}
+.hero-note{bottom:24px;left:28px;max-width:calc(100% - 56px);font-size:9px}
+.hero-index{right:25px;bottom:29px}
+}
+@media(max-width:480px){
+.hero{padding-right:22px;padding-left:22px}
+.hero h1{font-size:clamp(43px,11.5vw,54px)}
+.hero .actions{gap:12px;margin-top:24px}
+.hero .actions .button{padding:13px 14px}
+.hero-note{bottom:20px;left:22px;gap:8px;padding:8px 10px;font-size:8px}
+.note-line{width:22px}
+.hero-index{display:none}
+.planet{top:10%;right:-21%;width:min(54vw,235px);opacity:.38}
+}`}</style>
       <motion.div
         className="stars"
         aria-hidden="true"

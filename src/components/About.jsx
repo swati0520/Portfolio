@@ -19,7 +19,23 @@ export default function About() {
 .stats small{display:block;margin-top:9px;color:#9c98aa;font-size:10px;line-height:1.45;letter-spacing:.2px}
 .resume-link{display:inline-flex;align-items:center;gap:8px;padding:11px 15px;border:1px solid #a990ff5c;border-radius:5px;background:#a990ff08;color:#d8cdff;font-size:12px;transition:transform .25s ease,border-color .25s ease,background .25s ease,box-shadow .25s ease}
 .resume-link:hover{transform:translateY(-2px);border-color:#b6a2ff;background:#a990ff14;box-shadow:0 8px 24px #9b7cff20}
-.resume-link:focus-visible{outline:2px solid #a990ff;outline-offset:4px}`}</style>
+.resume-link:focus-visible{outline:2px solid #a990ff;outline-offset:4px}
+@media(max-width:760px){
+.section{padding:85px 24px;scroll-margin-top:78px}
+.about{grid-template-columns:1fr;align-items:start;gap:18px}
+.about .section-head h2{margin-bottom:22px}
+.about-copy{max-width:none;padding-top:0}
+.about-copy>p{font-size:14px}
+.stats{gap:9px;margin:24px 0}
+.stats>div{padding:15px 11px}
+}
+@media(max-width:480px){
+.section{padding-right:20px;padding-left:20px}
+.stats{gap:7px}
+.stats>div{padding:13px 9px}
+.stats b{font-size:25px}
+.stats small{font-size:9px}
+}`}</style>
       <div className="section-head">
         <p className="eyebrow">A LITTLE ABOUT ME</p>
         <h2 id="about-heading">Engineering ideas<br />into <em>real impact.</em></h2>
